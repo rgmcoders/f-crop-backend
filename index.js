@@ -190,6 +190,7 @@ function getAllowedOrigins() {
     'http://localhost:3000',
     'http://localhost:5173',
     'https://f-crop.vercel.app',
+    'wss://f-crop-backend.vercel.app/socket.io',
   ];
   if (env.CLIENT_URL) list.push(env.CLIENT_URL.replace(/\/+$/, ''));
   if (env.APP_URL) list.push(env.APP_URL.replace(/\/+$/, ''));
